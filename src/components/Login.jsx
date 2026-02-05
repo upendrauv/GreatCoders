@@ -24,7 +24,7 @@ function Login() {
 
     try {
       const res = await axios.post('http://localhost:8080/api/auth/login', formData);
-
+      console.log("hmmmm")
       const token = res.data.token;
       console.log(res)
       console.log(res.data.role)
@@ -44,7 +44,8 @@ console.log(decoded)
       else navigate("/");
 
     } catch (err) {
-      console.log(err)
+      console.log("hiiiii")
+      console.log(err.response)
        alert(err.response ? err.response.data : "Login failed");
       //alert(err.response.data)
     }

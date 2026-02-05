@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-function DriverDashBoard() {
+function DriverDashBoard() 
+{
   return (
     <>
               <h1>Welcome, Driver!</h1>
